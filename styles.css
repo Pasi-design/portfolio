@@ -1649,6 +1649,7 @@ html.has-cursor .cursor-ring, html.has-cursor .cursor-dot{ opacity:1; }
 .hero--editorial .hw-highlight.lit{color:var(--cobalt);background:linear-gradient(transparent 65%,rgba(242,169,60,.35) 65%);border-radius:0;padding:0;margin:0;box-decoration-break:clone;-webkit-box-decoration-break:clone}
 .hero-support{max-width:570px;color:var(--ink-2);font-size:clamp(.98rem,1.2vw,1.08rem);line-height:1.8}
 .hero-support strong{color:var(--ink);font-weight:800}
+.hero-support .hero-specialization{color:var(--cobalt);font-weight:800;text-decoration:underline;text-decoration-color:var(--amber);text-decoration-thickness:2px;text-underline-offset:4px;}
 .hero--editorial .hero-bottom{margin-top:30px}
 .hero--editorial .hero-actions{gap:12px}
 .hero--editorial .hero-stats--editorial{display:flex;gap:clamp(24px,3.2vw,46px);margin-top:42px;padding-top:22px;border-top:1px solid var(--line);flex-wrap:wrap}
