@@ -1960,3 +1960,17 @@ html[data-theme="dark"] .about-panel p,html[data-theme="dark"] .career-content p
 @media(hover:none){.gallery-project--carousel{transform:none}}
 @media(max-width:760px){.gallery-carousel{padding:28px max(7vw,20px) 40px;gap:15px}.gallery-project--carousel,.gallery-project--ladder{flex-basis:min(76vw,310px);width:min(76vw,310px);aspect-ratio:.86}.gallery-project--carousel.is-active,.gallery-project--ladder.is-active{transform:translateY(-7px) scale(1.015)}.gallery-project-captions{justify-content:flex-start;gap:17px;padding-bottom:6px}.gallery-arrow{width:38px;height:38px}}
 @media(prefers-reduced-motion:reduce){.gallery-carousel{scroll-behavior:auto}.gallery-project--carousel,.gallery-project--ladder{transition:none}}
+
+
+/* Digital marketing service link — placed with the related growth skill group. */
+.skill-group--growth .growth-service-link{
+  display:inline-flex;align-items:center;gap:9px;margin-top:22px;padding:10px 14px;
+  border:1px solid rgba(42,51,224,.22);border-radius:999px;background:rgba(42,51,224,.07);
+  color:var(--cobalt);font-size:.82rem;font-weight:700;line-height:1.35;
+  transition:background var(--d) var(--ease),color var(--d) var(--ease),border-color var(--d) var(--ease),transform var(--d-fast) var(--ease);
+}
+.skill-group--growth .growth-service-link svg{width:14px;height:14px;flex:0 0 auto;transition:transform var(--d) var(--ease)}
+.skill-group--growth .growth-service-link:hover{background:var(--cobalt);border-color:var(--cobalt);color:#fff;transform:translateY(-2px)}
+.skill-group--growth .growth-service-link:hover svg{transform:translate(2px,-2px)}
+html[data-theme="dark"] .skill-group--growth .growth-service-link{background:rgba(130,140,255,.1);border-color:rgba(150,158,255,.25);color:#b9c0ff}
+html[data-theme="dark"] .skill-group--growth .growth-service-link:hover{background:var(--cobalt);border-color:var(--cobalt);color:#fff}
