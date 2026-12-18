@@ -2073,3 +2073,6 @@ html[data-theme="dark"] #toolkit .tool-float--ai b{color:#8a500e}
 html[data-theme="dark"] #toolkit .tool-float--claude b{color:#82512a}
 html[data-theme="dark"] #toolkit .tool-float--chatgpt b{color:#17664f}
 html[data-theme="dark"] #toolkit .tool-float--canva b{color:#245c9d}
+
+/* Experience: remove only the dark-mode entry background. */
+html[data-theme="dark"] #experience .career-content{background:transparent}
