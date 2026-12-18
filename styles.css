@@ -1951,7 +1951,7 @@ html[data-theme="dark"] .about-panel p,html[data-theme="dark"] .career-content p
 .ladder-caption strong{font:500 clamp(1.45rem,2.6vw,2rem)/1 'Manrope',sans-serif;letter-spacing:-.055em;color:#fff;text-transform:lowercase}
 .ladder-caption em{font:500 .72rem 'Manrope',sans-serif;font-style:normal;color:rgba(255,255,255,.68)}
 .gallery-carousel-progress{height:2px;background:var(--line);margin:0 2px 17px;overflow:hidden}
-.gallery-carousel-progress span{display:block;width:14.285%;height:100%;background:var(--cobalt);transition:width .35s ease}
+.gallery-carousel-progress span{display:block;width:11.111%;height:100%;background:var(--cobalt);transition:width .35s ease}
 .gallery-project-captions{display:flex;justify-content:space-between;gap:12px;overflow-x:auto;margin:0 0 8px;scrollbar-width:none}
 .gallery-project-captions>span{display:flex;align-items:center;gap:7px;color:var(--ink-2);opacity:.58;white-space:nowrap;transition:opacity .25s ease}
 .gallery-project-captions>span b{font:700 .63rem 'IBM Plex Mono',monospace;color:var(--cobalt)}
@@ -1974,3 +1974,50 @@ html[data-theme="dark"] .about-panel p,html[data-theme="dark"] .career-content p
 .skill-group--growth .growth-service-link:hover svg{transform:translate(2px,-2px)}
 html[data-theme="dark"] .skill-group--growth .growth-service-link{background:rgba(130,140,255,.1);border-color:rgba(150,158,255,.25);color:#b9c0ff}
 html[data-theme="dark"] .skill-group--growth .growth-service-link:hover{background:var(--cobalt);border-color:var(--cobalt);color:#fff}
+
+/* Laptop mockups for the two new gallery projects. Screens retain their native aspect ratios. */
+.gallery-project--uxerblend{
+  background:radial-gradient(ellipse at 70% 28%,#e4a16b 0%,transparent 54%),
+    radial-gradient(ellipse at 10% 44%,#568b8a 0%,transparent 60%),
+    linear-gradient(155deg,#e8d7c4 0%,#66695c 55%,#25343b 100%);
+}
+.gallery-project--ziaraco{
+  background:radial-gradient(ellipse at 67% 18%,#ede0cf 0%,transparent 58%),
+    radial-gradient(ellipse at 6% 45%,#b09383 0%,transparent 60%),
+    linear-gradient(155deg,#dfcfc1 0%,#927b70 53%,#40332c 100%);
+}
+.gallery-project--laptop .gallery-laptop{
+  position:absolute;top:42%;left:50%;width:94%;display:block;
+  transform:translate(-50%,-50%);z-index:1;
+  filter:drop-shadow(0 17px 15px rgba(24,21,18,.35));
+}
+.gallery-laptop-screen{
+  position:relative;display:block;width:88%;margin:0 auto;
+  padding:3.2% 2.1% 2.3%;border-radius:5% 5% 1.6% 1.6% / 8% 8% 3% 3%;
+  background:linear-gradient(145deg,#41454a,#0e1014 36%,#25272b);
+  border:1px solid #777b80;box-shadow:inset 0 0 0 1px rgba(255,255,255,.08);
+}
+.gallery-laptop-screen:before{
+  content:"";position:absolute;top:2.5%;left:50%;width:2.2%;aspect-ratio:1;
+  transform:translateX(-50%);border-radius:50%;background:#111b2b;
+  box-shadow:inset 0 0 0 1px #505762;
+}
+.gallery-laptop-screen img{
+  display:block;width:100%;height:auto;object-fit:contain;border-radius:1px;
+}
+.gallery-project--laptop:hover img,.gallery-project--laptop:focus-visible img{
+  transform:none;filter:none;
+}
+.gallery-laptop-base{
+  position:relative;display:block;width:100%;height:0;padding-bottom:3.4%;
+  margin-top:-1px;background:linear-gradient(180deg,#e7e8ea 0%,#a0a4aa 36%,#62666d 100%);
+  border-radius:1% 1% 12% 12% / 15% 15% 100% 100%;
+  box-shadow:0 2px 0 rgba(20,22,28,.55);
+}
+.gallery-laptop-base:before{
+  content:"";position:absolute;top:0;left:42%;right:42%;height:48%;
+  border-radius:0 0 30% 30%;background:#747880;
+}
+.gallery-project--laptop .gallery-project-shade{
+  z-index:0;background:linear-gradient(180deg,transparent 25%,rgba(15,17,22,.08) 50%,rgba(15,17,22,.76) 100%);
+}
