@@ -2021,3 +2021,55 @@ html[data-theme="dark"] .skill-group--growth .growth-service-link:hover{backgrou
 .gallery-project--laptop .gallery-project-shade{
   z-index:0;background:linear-gradient(180deg,transparent 25%,rgba(15,17,22,.08) 50%,rgba(15,17,22,.76) 100%);
 }
+
+/* Homepage dark theme — contrast fixes limited to About, Process, Experience and Toolkit. */
+html[data-theme="dark"] #about.about-story,
+html[data-theme="dark"] #toolkit.toolkit-section{background:var(--paper-2)}
+html[data-theme="dark"] #process.process-section{background:var(--paper)}
+
+/* About: readable text over dark chapter surfaces, including inactive chapters. */
+html[data-theme="dark"] #about .about-journey-rail,
+html[data-theme="dark"] #about .about-journey-rail .mono-tag{color:#b5b7c2}
+html[data-theme="dark"] #about .about-rail-line{background:linear-gradient(90deg,var(--cobalt),var(--line))}
+html[data-theme="dark"] #about .about-panel{opacity:.9}
+html[data-theme="dark"] #about .about-panel.is-current{opacity:1}
+html[data-theme="dark"] #about .about-panel:nth-child(3){background:#1b2929}
+html[data-theme="dark"] #about .about-panel-label{color:#aeb3ff}
+html[data-theme="dark"] #about .about-panel h3 em,
+html[data-theme="dark"] #about .about-story-head h2 span{color:var(--cobalt-bright)}
+html[data-theme="dark"] #about .about-panel-number{color:#707896}
+html[data-theme="dark"] #about .about-panel-foot{color:#c1c4d0;border-color:var(--line)}
+html[data-theme="dark"] #about .about-stats--strip{border-color:var(--line)}
+
+/* Process: dark background, clear stage labels, and contrasting active numbers. */
+html[data-theme="dark"] #process .process-track:before{background:linear-gradient(90deg,var(--amber),var(--line),var(--cobalt))}
+html[data-theme="dark"] #process .process-stage-no{border-color:#505775}
+html[data-theme="dark"] #process .process-stage.is-visible .process-stage-no{
+  background:var(--cobalt);color:#11131b;border-color:var(--cobalt)
+}
+html[data-theme="dark"] #process .process-stage-kicker{color:var(--cobalt-bright)}
+html[data-theme="dark"] #process .process-stage-output{color:#b5b7c2}
+
+/* Experience: dates, role labels and chips are readable on dark surfaces. */
+html[data-theme="dark"] #experience .career-spine{background:var(--line)}
+html[data-theme="dark"] #experience .career-date,
+html[data-theme="dark"] #experience .career-content h3 span{color:#b5b7c2}
+html[data-theme="dark"] #experience .career-node{border-color:#505775}
+html[data-theme="dark"] #experience .career-stop.is-visible .career-node{
+  background:var(--cobalt);color:#11131b;border-color:var(--cobalt)
+}
+html[data-theme="dark"] #experience .career-type{color:var(--amber)}
+html[data-theme="dark"] #experience .career-tags span{background:#252938;color:#d8dae4;border-color:#41465a}
+
+/* Toolkit: readable floating labels and a subtle dark-mode orbit. */
+html[data-theme="dark"] #toolkit .toolkit-copy h2 em{color:var(--cobalt-bright)}
+html[data-theme="dark"] #toolkit .toolkit-note,
+html[data-theme="dark"] #toolkit .tool-cloud-caption{color:#b5b7c2}
+html[data-theme="dark"] #toolkit .tool-orbit{border-color:rgba(161,166,255,.3)}
+html[data-theme="dark"] #toolkit .tool-cloud:before{background:radial-gradient(circle,#363b62 0%,rgba(54,59,98,.35) 48%,transparent 72%)}
+html[data-theme="dark"] #toolkit .tool-float span{color:#f2f1ed}
+html[data-theme="dark"] #toolkit .tool-float--figma b{color:#ad3925}
+html[data-theme="dark"] #toolkit .tool-float--ai b{color:#8a500e}
+html[data-theme="dark"] #toolkit .tool-float--claude b{color:#82512a}
+html[data-theme="dark"] #toolkit .tool-float--chatgpt b{color:#17664f}
+html[data-theme="dark"] #toolkit .tool-float--canva b{color:#245c9d}
