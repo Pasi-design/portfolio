@@ -590,12 +590,21 @@
   var wrap=document.querySelector('[data-gallery-carousel]'); if(!wrap)return;
   var track=wrap.querySelector('[data-gallery-track]'),slides=[].slice.call(track.querySelectorAll('.gallery-project'));
   var labels=[].slice.call(wrap.querySelectorAll('.gallery-project-captions>span'));
+  var captionRow=wrap.querySelector('.gallery-project-captions');
   var current=wrap.querySelector('[data-gallery-current]'),progress=wrap.querySelector('[data-gallery-progress]');
   var index=0,timer;
   function activate(i,scroll){
     index=Math.max(0,Math.min(slides.length-1,i));
     slides.forEach(function(s,n){s.classList.toggle('is-active',n===index)});
     labels.forEach(function(s,n){s.classList.toggle('is-active',n===index)});
+    // Keep the active caption in view on phones without moving the page.
+    if(captionRow && labels[index] && matchMedia('(max-width: 760px)').matches){
+      var rowRect=captionRow.getBoundingClientRect(), labelRect=labels[index].getBoundingClientRect();
+      if(labelRect.left<rowRect.left || labelRect.right>rowRect.right){
+        var left=captionRow.scrollLeft+labelRect.left-rowRect.left-(captionRow.clientWidth-labelRect.width)/2;
+        captionRow.scrollTo({left:Math.max(0,left),behavior:'auto'});
+      }
+    }
     if(current)current.textContent=String(index+1).padStart(2,'0');
     if(progress)progress.style.width=((index+1)/slides.length*100)+'%';
     if(scroll){var s=slides[index];track.scrollTo({left:s.offsetLeft-(track.clientWidth-s.clientWidth)/2,behavior:matchMedia('(prefers-reduced-motion: reduce)').matches?'auto':'smooth'})}

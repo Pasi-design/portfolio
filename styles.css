@@ -2076,3 +2076,14 @@ html[data-theme="dark"] #toolkit .tool-float--canva b{color:#245c9d}
 
 /* Experience: remove only the dark-mode entry background. */
 html[data-theme="dark"] #experience .career-content{background:transparent}
+
+/* Mobile-only gallery caption spacing and mobile navigation CTA alignment. */
+@media(max-width:760px){
+  .gallery-carousel-wrap .gallery-project-captions{display:flex;justify-content:flex-start;align-items:center;flex-wrap:nowrap;gap:18px;min-width:0;max-width:100%;overflow-x:auto;overflow-y:hidden;overscroll-behavior-x:contain;padding:0 2px 8px;scrollbar-width:none}
+  .gallery-carousel-wrap .gallery-project-captions::-webkit-scrollbar{display:none}
+  .gallery-carousel-wrap .gallery-project-captions>span{flex:0 0 auto;min-width:max-content;gap:7px;white-space:nowrap}
+  .gallery-carousel-wrap .gallery-project-captions>span b,.gallery-carousel-wrap .gallery-project-captions>span strong{flex-shrink:0;white-space:nowrap}
+}
+@media(max-width:860px){
+  .mobile-menu .mobile-cta{justify-content:center;align-items:center;text-align:center}
+}

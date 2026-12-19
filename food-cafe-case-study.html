@@ -3,8 +3,8 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Food Cafe — Product Design Case Study — Pasindu Madhushanka</title>
-<meta name="description" content="A UX and UI design case study for Food Cafe, a Canadian mobile food ordering experience. Explore the research, user journeys, interface and design system.">
+<title>Food Cafe — 40% Less Task Time — Pasindu Madhushanka</title>
+<meta name="description" content="A four-week UI/UX case study for a Canadian food-ordering app, with a reported 40% reduction in task-completion time during usability testing.">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700;800&family=Manrope:wght@400;500;600;700;800&family=Playfair+Display:ital,wght@0,600;0,700;1,600;1,700&family=IBM+Plex+Mono:wght@400;500;600&display=swap" rel="stylesheet">
@@ -49,7 +49,75 @@ body{background:var(--fc-paper);color:var(--fc-ink);font-family:var(--fc-sans)}
 @media(max-width:900px){.fc-hero-grid{grid-template-columns:1fr;gap:20px}.fc-hero-art{min-height:390px}.fc-hero-art img{max-width:650px}.fc-layout{grid-template-columns:1fr;gap:0;padding-top:60px}.fc-side{display:none}.fc-project-bar{grid-template-columns:repeat(2,1fr)}.fc-meta:nth-child(3){border-left:0;padding-left:0;border-top:1px solid var(--fc-line)}.fc-meta:nth-child(4){border-top:1px solid var(--fc-line)}.fc-process{grid-template-columns:repeat(2,1fr)}.fc-phase:nth-child(3){border-left:0;padding-left:0;border-top:1px solid var(--fc-line)}.fc-phase:nth-child(4){border-top:1px solid var(--fc-line)}}
 @media(max-width:600px){.fc-wrap{padding:0 20px}.fc-hero{padding:32px 0 54px}.fc-breadcrumb{margin-bottom:38px}.fc-hero h1{font-size:clamp(3.1rem,16vw,5rem)}.fc-hero-grid{gap:0}.fc-hero-art{min-height:300px;margin-top:12px}.fc-stamp{width:78px;height:78px;font-size:.5rem}.fc-stamp b{font-size:1.3rem}.fc-project-bar{margin-top:36px}.fc-meta{padding:17px 10px 17px 0}.fc-meta+.fc-meta{padding-left:14px}.fc-meta strong{font-size:.8rem}.fc-layout{padding:58px 20px 70px}.fc-section{padding-bottom:62px;margin-bottom:58px}.fc-audience,.fc-problem-grid,.fc-principles{grid-template-columns:1fr}.fc-audience-card{min-height:0}.fc-audience-card p{margin-top:12px}.fc-problem{min-height:0}.fc-problem h3{margin-top:16px}.fc-insights{grid-template-columns:1fr}.fc-insight:nth-child(odd){border-right:0}.fc-insight:nth-child(even){padding-left:0}.fc-process{grid-template-columns:1fr}.fc-phase,.fc-phase+.fc-phase{padding:20px 0;border-left:0;border-top:1px solid var(--fc-line)}.fc-phase:first-child{border-top:0}.fc-design-system{grid-template-columns:1fr;padding:25px}.fc-palette{justify-content:flex-start}.fc-palette i{height:72px;width:36px}.fc-palette i:nth-child(2n){height:58px}.fc-results{padding:25px}.fc-result-grid{grid-template-columns:1fr;gap:22px}.fc-result strong{font-size:3rem}.fc-results-head{display:block}.fc-results-head span{display:block;margin-top:10px}.fc-image-feature{padding:12px}.fc-image-caption{display:block;line-height:1.8}.fc-image-caption strong{display:block}.fc-section h2{font-size:2.55rem}}
 @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}*,*:before,*:after{animation-duration:.01ms!important;transition-duration:.01ms!important}}
+
+/* Outcome-first case study: readable headline and compact result context. */
+.fc-hero h1{font-size:clamp(3.3rem,6.5vw,6.4rem)}
+.fc-top-results + .fc-project-bar{margin-top:28px}
+.fc-top-results .fc-result-note{max-width:85ch;margin-top:17px!important}
+@media(max-width:600px){.fc-hero h1{font-size:clamp(2.7rem,11vw,4.5rem)}.fc-top-results-head{flex-wrap:wrap;gap:6px}.fc-top-results + .fc-project-bar{margin-top:22px}}
+
+/* Authentic project evidence: retain the full screenshots, including on mobile. */
+.fc-evidence-grid{display:grid;grid-template-columns:minmax(0,.85fr) minmax(0,1.15fr);gap:14px;margin-top:24px}
+.fc-evidence-card{margin:0;min-width:0;overflow:hidden;background:var(--fc-white);border:1px solid var(--fc-line);border-radius:6px}
+.fc-evidence-card--wide{grid-column:1/-1}
+.fc-evidence-visual{display:flex;align-items:center;justify-content:center;padding:14px;background:#292824;min-height:200px}
+.fc-evidence-visual img{display:block;width:100%;height:auto;object-fit:contain;border-radius:3px}
+.fc-evidence-card--message .fc-evidence-visual img{max-width:332px}
+.fc-evidence-card--wide .fc-evidence-visual{min-height:0}
+.fc-evidence-card figcaption{padding:17px 18px;font-size:.84rem;line-height:1.65;color:#625d55}
+.fc-evidence-card figcaption strong{display:block;color:var(--fc-ink);font-size:1rem;margin-bottom:4px}
+@media(max-width:600px){.fc-evidence-grid{grid-template-columns:1fr}.fc-evidence-visual{min-height:0;padding:10px}.fc-evidence-card figcaption{padding:14px}}
+
+/* Compact process artifacts and interface showcase — Food Cafe only. */
+.fc-artifact-block{margin-top:34px}
+.fc-artifact-block>h3{font-size:1.38rem;letter-spacing:-.045em;margin:0 0 8px}
+.fc-artifact-block>p{font-size:.9rem;line-height:1.65;margin:0 0 16px}
+.fc-flow-compare{display:grid;grid-template-columns:minmax(0,.8fr) minmax(0,1.2fr);gap:14px;align-items:stretch}
+.fc-artifact-card,.fc-showcase-card{display:flex;flex-direction:column;min-width:0;margin:0;border:1px solid #e0d8cc;border-radius:10px;overflow:hidden;background:#fffdfa;color:#20201d}
+.fc-artifact-card--final{border-color:#e4ab9b}
+.fc-artifact-card-head{padding:18px 18px 12px}
+.fc-artifact-card-head small{display:block;color:#8d7567;font:500 .66rem/1.4 'IBM Plex Mono',monospace;letter-spacing:.08em;text-transform:uppercase;margin-bottom:7px}
+.fc-artifact-card--final .fc-artifact-card-head small{color:#a63325}
+.fc-artifact-card-head h4{font-size:1.05rem;letter-spacing:-.025em;line-height:1.3;margin:0;color:#20201d}
+.fc-artifact-card-head p{font-size:.81rem;line-height:1.55;margin:7px 0 0;color:#6a6258}
+.fc-artifact-visual{display:flex;align-items:center;justify-content:center;min-width:0;background:#f0ebe2;padding:12px}
+.fc-artifact-visual--flow{height:330px}
+.fc-artifact-visual--wireframes{background:#292824;padding:18px;min-height:120px}
+.fc-artifact-visual img{display:block;width:100%;height:100%;object-fit:contain;max-height:330px}
+.fc-artifact-visual--wireframes img{width:min(100%,640px);height:auto;max-height:225px}
+.fc-artifact-visual:focus-visible,.fc-artifact-link:focus-visible{outline:2px solid #a63325;outline-offset:-3px}
+.fc-artifact-caption{display:flex;align-items:center;justify-content:space-between;gap:10px;flex-wrap:wrap;padding:13px 17px;font-size:.78rem;line-height:1.5;color:#6d6257;margin-top:auto}
+.fc-artifact-link{color:#9e3427;text-decoration:none;font-weight:700;white-space:nowrap}
+.fc-artifact-link:hover{text-decoration:underline}
+.fc-flow-simple{list-style:none;margin:0;padding:0 18px 18px;display:flex;flex-direction:column;gap:15px;align-items:center;justify-content:center;min-height:330px}
+.fc-flow-simple li{position:relative;width:min(100%,190px);padding:9px 12px;border-radius:6px;border:1px solid #d9cec0;color:#484137;background:#f5f0e8;text-align:center;font-size:.82rem;font-weight:600;line-height:1.25}
+.fc-flow-simple li:not(:last-child)::after{content:"↓";position:absolute;top:100%;left:50%;transform:translateX(-50%);font-size:.82rem;color:#9c8c7d;line-height:16px}
+.fc-flow-simple li:last-child{border-color:#deb5a6;background:#f9e9e2;color:#a63325}
+.fc-showcase-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:14px;margin-top:32px;align-items:stretch}
+.fc-showcase-card .fc-artifact-visual{height:300px;padding:12px}
+.fc-showcase-caption{padding:15px 15px 17px;display:flex;flex:1;flex-direction:column;gap:7px}
+.fc-showcase-caption strong{color:#20201d;font:700 .94rem/1.35 var(--fc-sans);letter-spacing:-.02em}
+.fc-showcase-caption span{font-size:.78rem;line-height:1.55;color:#6d6257}
+.fc-showcase-caption .fc-artifact-link{font-size:.78rem;margin-top:auto;padding-top:5px;align-self:flex-start}
+@media(max-width:1100px) and (min-width:901px){.fc-showcase-card .fc-artifact-visual{height:250px}}
+@media(max-width:650px){.fc-flow-compare{grid-template-columns:minmax(0,1fr)}.fc-artifact-visual--flow{height:auto;min-height:0}.fc-artifact-visual--flow img{height:auto;max-height:350px}.fc-flow-simple{min-height:0;padding-top:4px;padding-bottom:20px}.fc-showcase-grid{grid-template-columns:1fr;gap:12px}.fc-showcase-card{display:grid;grid-template-columns:minmax(0,.9fr) minmax(0,1.1fr);align-items:stretch}.fc-showcase-card .fc-artifact-visual{height:210px;padding:9px}.fc-showcase-caption{padding:14px 12px;justify-content:center}.fc-showcase-caption .fc-artifact-link{margin-top:6px}.fc-artifact-visual--wireframes{padding:9px}.fc-artifact-caption{padding:12px}.fc-artifact-card-head{padding:15px 15px 12px}}
+@media(max-width:350px){.fc-showcase-card{grid-template-columns:minmax(0,1fr)}.fc-showcase-card .fc-artifact-visual{height:200px}}
+#outcome{border-bottom:0;padding-bottom:0}
+
+/* Research insights: a nested editorial block within Focused process. */
+.fc-research-insights{margin:44px 0 38px;padding-top:30px;border-top:1px solid var(--fc-line)}
+.fc-research-insights .fc-eyebrow{margin-bottom:15px}
+.fc-research-insights h3{font:700 clamp(2rem,3.8vw,3.5rem)/1.08 var(--fc-sans);letter-spacing:-.065em;color:var(--fc-ink);max-width:780px;margin:0 0 20px}
+.fc-research-insights h3 em{font:italic 600 1em var(--fc-serif);color:var(--fc-red)}
+.fc-research-insights>p{max-width:780px}
+.fc-research-insights .fc-insights{grid-template-columns:repeat(2,minmax(0,1fr));margin-top:24px}
+.fc-research-insights .fc-insight{min-width:0;grid-template-columns:30px minmax(0,1fr)}
+@media(max-width:600px){.fc-research-insights{margin:32px 0;padding-top:24px}.fc-research-insights h3{font-size:clamp(1.9rem,8vw,2.5rem);margin-bottom:16px}.fc-research-insights .fc-insights{grid-template-columns:minmax(0,1fr);margin-top:18px}.fc-research-insights .fc-insight{padding:16px 0;grid-template-columns:25px minmax(0,1fr);gap:10px}}
+
+/* Temporarily hide the floating service navigation on this case-study page. */
+.float-nav[hidden]{display:none!important}
 </style>
+<link rel="stylesheet" href="food-cafe-prototype/prototype.css">
 </head>
 <body>
 <a class="skip-link" href="#main">Skip to content</a><div class="scroll-progress" aria-hidden="true"></div>
@@ -57,34 +125,128 @@ body{background:var(--fc-paper);color:var(--fc-ink);font-family:var(--fc-sans)}
 <div class="mobile-menu" id="mobileMenu"><span class="mono-tag">Menu — 01 / 04</span><a href="index.html#work">Work</a><a href="index.html#about">About</a><a href="index.html#process">Process</a><a href="index.html#contact">Contact</a><a class="btn btn-primary mobile-cta" href="index.html#contact">Start a project</a></div>
 <main id="main">
 <section class="fc-hero"><div class="fc-wrap"><nav class="fc-breadcrumb" aria-label="Breadcrumb"><a href="index.html">Home</a><span class="slash">/</span><a href="index.html#work">Selected work</a><span class="slash">/</span><span>Food Cafe</span></nav>
-<div class="fc-hero-grid"><div><div class="fc-kicker">Product design case study · 2024</div><h1>Good food.<br>Less <em>friction.</em></h1><p class="fc-lede">Designing a smoother way to discover restaurants, customise a meal and place an order — bringing the whole journey together in one thoughtful mobile experience.</p><div class="fc-chips"><span class="fc-chip">Food &amp; delivery</span><span class="fc-chip">Mobile commerce</span><span class="fc-chip">Canada</span></div></div>
+<div class="fc-hero-grid"><div><div class="fc-kicker">Product design case study · 2024</div><h1>40% less<br><em>task time.</em></h1><p class="fc-lede">I designed a mobile ordering experience for a Canadian food and delivery client in four weeks. The project summary reports a 40% reduction in task-completion time during usability testing, supporting a simpler journey from discovery to checkout.</p><div class="fc-chips"><span class="fc-chip">Food &amp; delivery</span><span class="fc-chip">Mobile commerce</span><span class="fc-chip">Canada</span></div></div>
 <div class="fc-hero-art"><div class="fc-stamp">MADE FOR<br><b>Food</b> LOVERS</div><img src="Food__2_.jpg" alt="Food Cafe mobile ordering app presented on a pastel desk" fetchpriority="high"></div></div>
-<div class="fc-project-bar"><div class="fc-meta"><span>My role</span><strong>UX Researcher · UI Designer</strong></div><div class="fc-meta"><span>Project</span><strong>Mobile ordering app</strong></div><div class="fc-meta"><span>Timeline</span><strong>2024 · Canada</strong></div><div class="fc-meta"><span>Tools</span><strong>Figma · FigJam · Maze</strong></div></div>
-<div class="fc-top-results" aria-label="Project-reported outcomes"><div class="fc-top-results-head"><span>PROJECT OUTCOMES</span><span>At a glance ↘</span></div><div class="fc-top-result-grid"><div><strong>40%</strong><span>Faster task completion reported</span></div><div><strong>4.6/5</strong><span>Reported user satisfaction</span></div><div><strong>100%</strong><span>Design goals marked as met</span></div></div></div></div></section>
-<section class="fc-layout"><aside class="fc-side"><div class="fc-side-inner"><div class="fc-side-label">The story</div><nav><a href="#overview" class="active">01&nbsp; Overview</a><a href="#challenge">02&nbsp; Challenge</a><a href="#research">03&nbsp; Research</a><a href="#process">04&nbsp; Process</a><a href="#solution">05&nbsp; Experience</a><a href="#system">06&nbsp; Design system</a><a href="#outcome">07&nbsp; Outcome</a></nav></div></aside>
+<div class="fc-top-results" aria-label="Project-reported outcomes"><div class="fc-top-results-head"><span>PROJECT OUTCOMES</span><span>Project-reported usability figures</span></div><div class="fc-top-result-grid"><div><strong>40%</strong><span>Reported reduction in task-completion time</span></div><div><strong>4.6/5</strong><span>Reported user satisfaction</span></div><div><strong>100%</strong><span>Design goals marked as met</span></div></div></div>
+<div class="fc-project-bar"><div class="fc-meta"><span>My role</span><strong>UX Researcher · UI Designer</strong></div><div class="fc-meta"><span>Project</span><strong>Mobile ordering app</strong></div><div class="fc-meta"><span>Timeline</span><strong>4 weeks · UI &amp; UX · 2024</strong></div><div class="fc-meta"><span>Tools</span><strong>Figma · FigJam · Maze</strong></div></div>
+</div></section>
+<section class="fc-layout"><aside class="fc-side"><div class="fc-side-inner"><div class="fc-side-label">The story</div><nav><a href="#overview" class="active">01&nbsp; Problem</a><a href="#process">02&nbsp; Focused process</a><a href="#solution">03&nbsp; Design decisions</a><a href="#prototype">04&nbsp; Interactive prototype</a><a href="#reflection">05&nbsp; What I learned</a><a href="#outcome">06&nbsp; What’s next</a></nav></div></aside>
 <div class="fc-content">
-<section class="fc-section" id="overview"><div class="fc-eyebrow">01 / Overview</div><h2>A better food-ordering experience starts <em>before</em> checkout.</h2><p class="fc-intro">Food Cafe is a mobile food ordering concept created for a Canadian client in 2024. The brief was to make the journey from finding a meal to confirming an order feel simple, clear and enjoyable.</p><p>The work brought together discovery, user-flow planning, interface design and a reusable design system. The focus was not simply to make screens look appealing, but to make the important decisions feel easier at every step.</p>
-<div class="fc-note"><div class="fc-note-mark">✳</div><p><strong>The design opportunity</strong><br>Help people spend less time figuring out the app and more time choosing what they actually want to eat.</p></div>
-<h3>Designed around three everyday needs</h3><div class="fc-audience"><div class="fc-audience-card"><span>01 / BUSY PROFESSIONALS</span><p>Find a satisfying meal quickly during a packed workday.</p></div><div class="fc-audience-card"><span>02 / STUDENTS</span><p>Browse affordable options without getting lost in too many choices.</p></div><div class="fc-audience-card"><span>03 / FAMILIES</span><p>Customise orders and understand the total before checking out.</p></div></div></section>
-<section class="fc-section" id="challenge"><div class="fc-eyebrow">02 / The challenge</div><h2>Too many steps can turn a simple craving into a <em>chore.</em></h2><p class="fc-intro">The project focused on three friction points in common food-ordering journeys: finding the right item, making custom choices and feeling confident at checkout.</p><div class="fc-problem-grid"><article class="fc-problem"><span class="n">01 — DISCOVERY</span><h3>Choice overload</h3><p>Competing options and unclear hierarchy make it harder to find a meal quickly.</p></article><article class="fc-problem"><span class="n">02 — CUSTOMISATION</span><h3>Too many decisions at once</h3><p>Dense option screens can interrupt the flow and make customisation feel complicated.</p></article><article class="fc-problem"><span class="n">03 — CHECKOUT</span><h3>Unclear order details</h3><p>When totals and next steps are difficult to scan, users can lose confidence before paying.</p></article></div></section>
-<section class="fc-section" id="research"><div class="fc-eyebrow">03 / Research &amp; insights</div><h2>Start with what people need. Then shape the <em>flow.</em></h2><p>The discovery phase included a competitor review and user interviews to understand how people browse, customise and complete food orders. The findings informed the information architecture and the core browse, order and track journeys.</p><div class="fc-insights"><div class="fc-insight"><b>01</b><p>People want to reach a relevant meal in just a few taps. Make discovery feel immediate.</p></div><div class="fc-insight"><b>02</b><p>Show customisation choices progressively instead of presenting every option at once.</p></div><div class="fc-insight"><b>03</b><p>Keep checkout predictable, with order details and totals easy to review.</p></div><div class="fc-insight"><b>04</b><p>Recommendations should support discovery without competing with the user's goal.</p></div><div class="fc-insight"><b>05</b><p>Make order status easy to find so people are not left wondering what happens next.</p></div></div></section>
-<section class="fc-section" id="process"><div class="fc-eyebrow">04 / Design process</div><h2>From understanding the problem to shaping the <em>experience.</em></h2><p class="fc-intro">A focused four-part process helped turn research findings into a clear, testable product experience.</p><div class="fc-process"><article class="fc-phase"><span>PHASE 01</span><h3>Discover</h3><p>Reviewed competitor experiences and interviewed users to identify patterns, needs and friction points.</p></article><article class="fc-phase"><span>PHASE 02</span><h3>Define</h3><p>Organised the information architecture and mapped the browse, order and tracking journeys.</p></article><article class="fc-phase"><span>PHASE 03</span><h3>Design</h3><p>Created wireframes, established reusable UI components and developed high-fidelity screens in Figma.</p></article><article class="fc-phase"><span>PHASE 04</span><h3>Validate</h3><p>Used interactive prototypes and usability feedback to refine the checkout and item-customisation flows.</p></article></div><h3 style="margin-top:38px">My contribution</h3><div class="fc-responsibilities"><span>UX research</span><span>Competitor analysis</span><span>Information architecture</span><span>User flows</span><span>Wireframing</span><span>UI design</span><span>Prototyping</span><span>Design system</span><span>Usability iteration</span></div></section>
-<section class="fc-section" id="solution"><div class="fc-eyebrow">05 / The experience</div><h2>Three moments. One connected <em>journey.</em></h2><p class="fc-intro">The interface was shaped around a simple sequence: discover something appealing, make it yours, then place the order with confidence.</p><div class="fc-principles"><article class="fc-principle"><span class="n">01 / FIND</span><h3>Make discovery effortless</h3><p>Prominent search, clear categories, nearby restaurants and popular menu items help people get started quickly.</p></article><article class="fc-principle"><span class="n">02 / PERSONALISE</span><h3>Keep choices manageable</h3><p>Present item details and customisation in a more focused way, so each decision feels clear.</p></article><article class="fc-principle"><span class="n">03 / COMPLETE</span><h3>Make checkout feel certain</h3><p>Bring selected items, quantities, delivery charges and totals together for an easier final review.</p></article></div>
-<div class="fc-image-feature"><img src="Home__5_.jpg" alt="Food Cafe home screen showing search, offers, nearby restaurants and popular menu" loading="lazy"><div class="fc-image-caption"><strong>01 — Home &amp; discovery</strong><span>Search · Offers · Nearby restaurants · Popular menu</span></div></div>
-<div class="fc-image-feature"><img src="Slice_17.jpg" alt="Annotated Food Cafe UI showing home discovery and order details screens" loading="lazy"><div class="fc-image-caption"><strong>02 — Interface decisions</strong><span>Feature annotations · Order details · Cart summary</span></div></div>
-<div class="fc-image-feature"><img src="Slice_11.jpg" alt="Food Cafe mobile app screen collection covering onboarding, ordering, chat and tracking" loading="lazy"><div class="fc-image-caption"><strong>03 — The wider product</strong><span>Onboarding · Profile · Restaurant · Chat · Tracking</span></div></div></section>
-<section class="fc-section" id="system"><div class="fc-eyebrow">06 / Design system</div><h2>A consistent visual language, built to <em>scale.</em></h2><p>The design system brings the experience together through reusable components and shared visual rules. Colour, typography, spacing, elevation and interaction states help maintain consistency as new screens and features are added.</p><div class="fc-design-system"><div><h3>One system.<br>Many touchpoints.</h3><p>A component-led foundation for a coherent experience across the app — from the first search to the final order confirmation.</p><div class="fc-token-list"><span>Colour tokens</span><span>Typography</span><span>Spacing</span><span>Components</span><span>States</span></div></div><div class="fc-palette" aria-label="Food Cafe colour palette"><i></i><i></i><i></i><i></i><i></i></div></div></section>
-<section class="fc-section" id="outcome"><div class="fc-eyebrow">07 / Outcome &amp; reflection</div><h2>A clearer journey — and a foundation for <em>what's next.</em></h2><p>The project brought the core ordering experience into a more connected flow, with clearer discovery, more focused customisation and a checkout that makes order details easier to review.</p><div class="fc-results"><div class="fc-results-head"><h3>Project-reported outcomes</h3><span>As recorded in the original case study</span></div><div class="fc-result-grid"><div class="fc-result"><strong>40%</strong><span>Reduction in task-completion time reported from usability testing.</span></div><div class="fc-result"><strong>4.6/5</strong><span>Average satisfaction score reported across tested user sessions.</span></div><div class="fc-result"><strong>100%</strong><span>Design goals marked as met in the original project summary.</span></div></div><p class="fc-result-note">Note: These figures are retained from the original project content. Before publishing, ensure the underlying test records and measurement method are available to substantiate them.</p></div>
-<h3 style="margin-top:42px">Where the product could go next</h3><div class="fc-audience"><div class="fc-audience-card"><span>01 / PERSONALISATION</span><p>Smarter recommendations, favourites and one-tap reordering.</p></div><div class="fc-audience-card"><span>02 / LOYALTY</span><p>Rewards and tailored offers that encourage repeat orders.</p></div><div class="fc-audience-card"><span>03 / CONFIDENCE</span><p>Live courier tracking, reviews and richer order updates.</p></div></div><div class="fc-note"><div class="fc-note-mark">✳</div><p><strong>What I took away</strong><br>A strong ordering experience is not about adding more features. It is about helping people make the next decision with less effort — and keeping that clarity consistent from screen to screen.</p></div></section>
+<section class="fc-section" id="overview"><div class="fc-eyebrow">01 / Problem</div><h2>Ordering food should not feel like <em>work.</em></h2><p class="fc-intro">Food Cafe was a mobile ordering concept for busy professionals, students and families. In four weeks, my job was to reduce decision friction without removing the choices people need.</p><div class="fc-problem-grid" id="challenge"><article class="fc-problem"><span class="n">01 / DISCOVERY</span><h3>Choice overload</h3><p>Make it easier to find a relevant meal among competing options.</p></article><article class="fc-problem"><span class="n">02 / CUSTOMISATION</span><h3>Too many choices</h3><p>Avoid dense option screens that interrupt the ordering journey.</p></article><article class="fc-problem"><span class="n">03 / CHECKOUT</span><h3>Unclear totals</h3><p>Make items, delivery charges and final totals easy to review.</p></article></div></section>
+<section class="fc-section" id="process"><div class="fc-eyebrow">02 / Focused process</div><h2>Four weeks. <em>Three priorities.</em></h2><p class="fc-intro" id="research">I used competitor reviews and user interviews to map the main friction points, then turned that research into a focused prototype. The goal was to test the journey, not simply polish screens.</p><div class="fc-process"><article class="fc-phase"><span>RESEARCH</span><h3>Discover</h3><p>Interview users and review comparable food-ordering experiences.</p></article><article class="fc-phase"><span>FLOW</span><h3>Define</h3><p>Map the browse, customise and checkout journeys around the highest-friction decisions.</p></article><article class="fc-phase"><span>UI</span><h3>Design</h3><p>Build wireframes, high-fidelity screens and reusable components in Figma.</p></article><article class="fc-phase"><span>TEST</span><h3>Refine</h3><p>Use interactive prototypes and usability feedback to revisit customisation and checkout.</p></article></div><div class="fc-responsibilities"><span>UX research</span><span>User flows</span><span>UI design</span><span>Prototyping</span><span>Design system</span><span>Usability iteration</span></div>
+<div class="fc-research-insights" id="research-insights" aria-labelledby="fc-research-heading">
+  <div class="fc-eyebrow">Research &amp; insights</div>
+  <h3 id="fc-research-heading">Start with what people need. Then shape the <em>flow.</em></h3>
+  <p>The discovery phase included a competitor review and user interviews to understand how people browse, customise and complete food orders. The findings informed the information architecture and the core browse, order and track journeys.</p>
+  <div class="fc-insights">
+    <div class="fc-insight"><b>01</b><p>People want to reach a relevant meal in just a few taps. Make discovery feel immediate.</p></div>
+    <div class="fc-insight"><b>02</b><p>Show customisation choices progressively instead of presenting every option at once.</p></div>
+    <div class="fc-insight"><b>03</b><p>Keep checkout predictable, with order details and totals easy to review.</p></div>
+    <div class="fc-insight"><b>04</b><p>Recommendations should support discovery without competing with the user's goal.</p></div>
+    <div class="fc-insight"><b>05</b><p>Make order status easy to find so people are not left wondering what happens next.</p></div>
+  </div>
+</div>
+<div class="fc-artifact-block" id="user-flow">
+<h3>Mapping the ordering journey</h3>
+<p>A simple ordering path establishes the core task. The final flow expands it to include account access, discovery, favourites, payment, tracking and review.</p>
+<div class="fc-flow-compare">
+  <article class="fc-artifact-card">
+    <div class="fc-artifact-card-head"><small>Simplified reference · Illustrative</small><h4>The core ordering path</h4><p>A conceptual baseline showing the main task without alternate paths or account actions.</p></div>
+    <ol class="fc-flow-simple" aria-label="Simplified food ordering journey">
+      <li>Open app</li><li>Find a meal</li><li>Select an item</li><li>Review cart</li><li>Place order</li><li>Order confirmed</li>
+    </ol>
+    <div class="fc-artifact-caption">Linear task journey</div>
+  </article>
+  <figure class="fc-artifact-card fc-artifact-card--final">
+    <div class="fc-artifact-card-head"><small>Final user flow · Figma</small><h4>The complete product journey</h4><p>Entry points, account decisions and connected paths from discovery to post-order actions.</p></div>
+    <a class="fc-artifact-visual fc-artifact-visual--flow" href="food-cafe-final-user-flow.webp" target="_blank" rel="noopener" aria-label="Open final user flow at full size"><img src="food-cafe-final-user-flow.webp" width="1410" height="1566" alt="Final Food Cafe user flow: onboarding branches into sign-in or sign-up, then home, search, categories, favourites, cart, account, checkout, payment, tracking and review." loading="lazy"></a>
+    <figcaption class="fc-artifact-caption"><span>Original user flow</span><a class="fc-artifact-link" href="food-cafe-final-user-flow.webp" target="_blank" rel="noopener">View full size ↗</a></figcaption>
+  </figure>
+</div>
+</div>
+<div class="fc-artifact-block" id="wireframes">
+<h3>Wireframes</h3>
+<p>Low-fidelity layouts established the screen hierarchy, navigation and checkout structure before the visual design was refined.</p>
+<figure class="fc-artifact-card">
+  <a class="fc-artifact-visual fc-artifact-visual--wireframes" href="food-cafe-wireframes.webp" target="_blank" rel="noopener" aria-label="Open wireframes at full size"><img src="food-cafe-wireframes.webp" width="2047" height="694" alt="Seven low-fidelity Food Cafe wireframes showing home, onboarding, filters, sign-up, login, order details and confirmation." loading="lazy"></a>
+  <figcaption class="fc-artifact-caption"><span>Discovery · Onboarding · Filters · Account · Checkout</span><a class="fc-artifact-link" href="food-cafe-wireframes.webp" target="_blank" rel="noopener">View full size ↗</a></figcaption>
+</figure>
+</div>
+</section>
+<section class="fc-section" id="solution"><div class="fc-eyebrow">03 / Design decisions</div><h2>Find. Personalise. <em>Complete.</em></h2><p class="fc-intro">Every decision served one of three moments: finding the right meal, making it yours, and reviewing an order confidently.</p><div class="fc-principles"><article class="fc-principle"><span class="n">01 / FIND</span><h3>Surface relevant meals</h3><p>Search, clear categories and nearby restaurants give people a direct starting point.</p></article><article class="fc-principle"><span class="n">02 / PERSONALISE</span><h3>Make options manageable</h3><p>Progressive customisation helps people focus on the decision in front of them.</p></article><article class="fc-principle"><span class="n">03 / COMPLETE</span><h3>Make the total visible</h3><p>A clear cart summary groups items, quantities, delivery fees and the total for final review.</p></article></div><div class="fc-showcase-grid" aria-label="Food Cafe design showcase">
+<figure class="fc-showcase-card"><a class="fc-artifact-visual" href="Home__5_.jpg" target="_blank" rel="noopener" aria-label="Open 01 — Home &amp; discovery at full size"><img src="Home__5_.jpg" width="1125" height="2436" alt="Food Cafe home screen showing search, offers, nearby restaurants and popular menu" loading="lazy"></a><figcaption class="fc-showcase-caption"><strong>01 — Home &amp; discovery</strong><span>Search · Offers · Nearby restaurants · Popular menu</span><a class="fc-artifact-link" href="Home__5_.jpg" target="_blank" rel="noopener">View full size ↗</a></figcaption></figure>
+<figure class="fc-showcase-card"><a class="fc-artifact-visual" href="Slice_17.jpg" target="_blank" rel="noopener" aria-label="Open 02 — Interface decisions at full size"><img src="Slice_17.jpg" width="4188" height="4728" alt="Annotated Food Cafe UI showing home discovery and order details screens" loading="lazy"></a><figcaption class="fc-showcase-caption"><strong>02 — Interface decisions</strong><span>Feature annotations · Order details · Cart summary</span><a class="fc-artifact-link" href="Slice_17.jpg" target="_blank" rel="noopener">View full size ↗</a></figcaption></figure>
+<figure class="fc-showcase-card"><a class="fc-artifact-visual" href="Slice_11.jpg" target="_blank" rel="noopener" aria-label="Open 03 — The wider product at full size"><img src="Slice_11.jpg" width="2306" height="8000" alt="Food Cafe mobile app screen collection covering onboarding, ordering, chat and tracking" loading="lazy"></a><figcaption class="fc-showcase-caption"><strong>03 — The wider product</strong><span>Onboarding · Profile · Restaurant · Chat · Tracking</span><a class="fc-artifact-link" href="Slice_11.jpg" target="_blank" rel="noopener">View full size ↗</a></figcaption></figure>
+</div>
+<div id="system"><div class="fc-design-system"><div><h3>One system.<br>Many touchpoints.</h3><p>A component-led foundation for a coherent experience across the app — from the first search to the final order confirmation.</p><div class="fc-token-list"><span>Colour tokens</span><span>Typography</span><span>Spacing</span><span>Components</span><span>States</span></div></div><div class="fc-palette" aria-label="Food Cafe colour palette"><i></i><i></i><i></i><i></i><i></i></div></div></div></section>
+<section class="fc-section fc-proto-section" id="prototype">
+<div class="fc-eyebrow">04 / Interactive prototype</div>
+<h2>Try the experience <em>yourself.</em></h2>
+<p class="fc-intro">Explore the high-fidelity mobile experience, from discovering a meal to placing an order. Tap directly on the phone to navigate the prototype.</p>
+<div class="fc-proto-stage" id="fc-prototype">
+  <div class="fc-proto-device-area">
+    <div class="fc-proto-device">
+      <div class="fc-proto-screen" id="fc-proto-screen">
+        <img id="fc-proto-image" src="food-cafe-prototype/Home.png" width="750" height="1624" alt="Food Cafe home screen" loading="lazy" draggable="false">
+        <div class="fc-proto-hotspots" id="fc-proto-hotspots"></div>
+      </div>
+    </div>
+    <div class="fc-proto-caption">Food Cafe · Original high-fidelity screens</div>
+  </div>
+  <div class="fc-proto-panel">
+    <div class="fc-proto-kicker">Interactive demo</div>
+    <h3 id="fc-proto-title" aria-live="polite">Discover a meal</h3>
+    <p id="fc-proto-hint" aria-live="polite">Tap a nearby restaurant or a popular menu item to start an order.</p>
+    <div class="fc-proto-journeys" aria-label="Explore a journey">
+      <button type="button" data-journey="home" aria-pressed="true">Browse &amp; order</button>
+      <button type="button" data-journey="splash" aria-pressed="false">Onboarding</button>
+      <button type="button" data-journey="orders" aria-pressed="false">Track an order</button>
+      <button type="button" data-journey="profile" aria-pressed="false">My account</button>
+    </div>
+    <div class="fc-proto-rule"></div>
+    <label for="fc-proto-picker">Explore all 22 screens<select id="fc-proto-picker"><option value="home">Home</option></select></label>
+    <div class="fc-proto-actions">
+      <button type="button" id="fc-proto-back" disabled>← Back</button>
+      <button type="button" id="fc-proto-reset" class="fc-proto-primary">Restart ↻</button>
+    </div>
+    <button type="button" id="fc-proto-state" hidden>View alternate state</button>
+    <style>#fc-proto-state[hidden]{display:none!important}</style>
+    <label class="fc-proto-show-label"><input type="checkbox" id="fc-proto-show"> Highlight clickable areas</label>
+    <p class="fc-proto-note">Tap on the in-app buttons or jump directly to a screen using the selector.</p>
+    <noscript><p>Enable JavaScript to explore the interactive screens.</p></noscript>
+  </div>
+</div>
+<p class="fc-proto-disclaimer">This screen-based demo uses the original Figma exports. Navigation is simulated; sample content stays as designed, and no live orders, payments or accounts are created.</p>
+</section>
+<section class="fc-section" id="reflection"><div class="fc-eyebrow">05 / What needed refinement</div><h2>The first design is not <em>the last.</em></h2><p class="fc-intro">Prototype feedback led me to revisit item customisation and checkout. These were the two parts of the journey where clarity mattered most, and where it was worth iterating instead of assuming that the initial screens were enough.</p><div class="fc-note"><div class="fc-note-mark">✳</div><p><strong>What I learned</strong><br>Moving quickly is only useful if the flow remains understandable. I would keep testing task time alongside order accuracy and confidence, so faster decisions do not come at the expense of correct orders.</p></div><p>For a future round of testing, I would record baseline completion time, the number of participants and before-and-after results for each change.</p>
+<h3 style="margin-top:38px">Project evidence</h3>
+<p>Client follow-ups and collaborative discussions formed part of the design review and refinement process.</p>
+<div class="fc-evidence-grid">
+  <figure class="fc-evidence-card fc-evidence-card--message">
+    <div class="fc-evidence-visual"><img src="food-cafe-client-message.webp" alt="Client message checking the progress of designs discussed in the previous meeting" width="332" height="125" loading="lazy"></div>
+    <figcaption><strong>Client feedback follow-up</strong>A message requesting an update on the design items from the previous meeting.</figcaption>
+  </figure>
+  <figure class="fc-evidence-card">
+    <div class="fc-evidence-visual"><img src="food-cafe-team-meeting.webp" alt="Internal team discussion in a video meeting, with participants’ profile photos blurred for privacy" width="1508" height="914" loading="lazy"></div>
+    <figcaption><strong>Internal team discussion</strong>A team meetup to discuss the project and align on the design work. Participant details have been anonymised.</figcaption>
+  </figure>
+  <figure class="fc-evidence-card fc-evidence-card--wide">
+    <div class="fc-evidence-visual"><img src="food-cafe-client-meeting.webp" alt="Screen-sharing session during a client video meeting" width="1468" height="461" loading="lazy"></div>
+    <figcaption><strong>Client meeting</strong>A screen-sharing discussion with the client as part of the design review process.</figcaption>
+  </figure>
+</div>
+</section>
+<section class="fc-section" id="outcome"><div class="fc-eyebrow">06 / What’s next</div><h2>A clearer journey. <em>More to validate.</em></h2><p class="fc-intro">The four-week engagement delivered the UI/UX concept and reusable design patterns. Next I would validate the reported prototype results with documented test sessions and explore improvements that support repeat ordering.</p><div class="fc-audience"><div class="fc-audience-card"><span>01 / PERSONALISATION</span><p>Test favourites and one-tap reordering for repeat customers.</p></div><div class="fc-audience-card"><span>02 / LOYALTY</span><p>Explore relevant rewards and tailored offers without slowing checkout.</p></div><div class="fc-audience-card"><span>03 / CONFIDENCE</span><p>Validate live courier tracking and clearer order updates.</p></div></div></section>
 <a class="fc-next" href="index.html#work"><div><span>Continue exploring</span><strong>Back to selected work</strong></div><div class="arrow">↗</div></a>
 </div></section>
 <section class="section section--tight"><div class="container"><div class="cta-banner fc-cta" data-reveal><div class="inner"><p class="eyebrow" style="color:#ffe0d8"><span class="dot"></span>Have a product challenge?</p><h2>Let's make the next experience feel effortless.</h2><p>I take on a small number of projects at a time, so every one gets full attention. Tell me what you're building.</p><div class="cta-actions"><a class="btn btn-on-dark magnetic" href="mailto:pasindu.uiux@gmail.com">Start a conversation ↗</a><a class="cta-email" href="mailto:pasindu.uiux@gmail.com">pasindu.uiux@gmail.com</a></div></div></div></div></section>
 </main>
 <footer class="footer"><div class="container"><div class="footer-top"><div class="footer-brand"><a class="logo" href="index.html">Pasindu&nbsp;Madhushanka</a><p>Product &amp; UX design, built with intention.</p></div><div class="footer-cols"><div class="footer-col"><h4>Quick links</h4><a href="index.html#work">Work</a><a href="index.html#about">About</a><a href="index.html#contact">Contact</a></div><div class="footer-col"><h4>Contact</h4><p>Colombo, Sri Lanka</p><a href="mailto:pasindu.uiux@gmail.com">pasindu.uiux@gmail.com</a><a href="tel:+94757676542">+94 75 767 6542</a></div><div class="footer-col"><h4>Follow</h4><div class="social-row"><a href="https://dribbble.com/PasinduDM" aria-label="Dribbble" target="_blank" rel="noopener">Dr</a><a href="https://www.linkedin.com/in/pasindu-uiux/" aria-label="LinkedIn" target="_blank" rel="noopener">in</a><a href="https://www.instagram.com/pasindu_uiux/" aria-label="Instagram" target="_blank" rel="noopener">Ig</a></div></div></div></div><div class="footer-bottom"><span>© 2026 Pasindu Madhushanka. All rights reserved.</span><span>Designed &amp; coded by hand — no template.</span></div></div></footer>
-<nav class="float-nav" aria-label="Services"><a class="float-cta" href="digital-marketing.html">Digital Marketing ↗</a><a class="float-cta" href="branding.html">Branding ↗</a></nav>
+<nav class="float-nav" aria-label="Services" hidden><a class="float-cta" href="digital-marketing.html">Digital Marketing ↗</a><a class="float-cta" href="branding.html">Branding ↗</a></nav>
 <script src="script.js"></script>
 <script>
 // Active section indicator for the editorial case-study index
 (() => { const links=[...document.querySelectorAll('.fc-side nav a')]; const sections=links.map(a=>document.querySelector(a.getAttribute('href'))).filter(Boolean); if(!('IntersectionObserver' in window)) return; const io=new IntersectionObserver(entries=>{entries.forEach(entry=>{if(entry.isIntersecting){links.forEach(a=>a.classList.toggle('active',a.getAttribute('href')==='#'+entry.target.id));}})},{rootMargin:'-25% 0px -65% 0px'}); sections.forEach(s=>io.observe(s)); })();
 </script>
+<script src="food-cafe-prototype/prototype.js"></script>
 </body></html>
