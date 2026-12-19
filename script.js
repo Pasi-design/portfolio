@@ -10,6 +10,32 @@
 
   /* ---------------- page veil (load reveal + link transitions) ---------------- */
   var veil = document.querySelector(".page-veil");
+  var navigationTimer;
+  function navigateWithVeil(href){
+    clearTimeout(navigationTimer);
+    veil.classList.remove("is-lifted");
+    navigationTimer = setTimeout(function(){
+      navigationTimer = undefined;
+      window.location.href = href;
+    }, 560);
+  }
+  // History restoration can reuse the outgoing page with its veil still closed.
+  // Cancel pending redirects and uncover the restored page without replaying the animation.
+  window.addEventListener("pagehide", function(){
+    clearTimeout(navigationTimer);
+    navigationTimer = undefined;
+  });
+  window.addEventListener("pageshow", function(e){
+    if(!e.persisted) return;
+    clearTimeout(navigationTimer);
+    navigationTimer = undefined;
+    if(!veil) return;
+    var previousTransition = veil.style.transition;
+    veil.style.transition = "none";
+    veil.classList.add("is-lifted");
+    void veil.offsetHeight;
+    veil.style.transition = previousTransition;
+  });
   function liftVeil(){
     if(!veil) return;
     requestAnimationFrame(function(){
@@ -28,8 +54,7 @@
     if(/^https?:\/\//i.test(href) || href.indexOf("mailto:") === 0 || href.indexOf("tel:") === 0 || href.indexOf("wa.me") !== -1) return;
     if(reduceMotion || !veil) return;
     e.preventDefault();
-    veil.classList.remove("is-lifted");
-    setTimeout(function(){ window.location.href = href; }, 560);
+    navigateWithVeil(href);
   });
 
   /* ---------------- header scroll behavior ---------------- */
@@ -311,8 +336,7 @@
     function goHut(){
       if(hutCard.getAttribute('data-locked') === 'true'){ openPW(); return; }
       if(veil && !reduceMotion){
-        veil.classList.remove('is-lifted');
-        setTimeout(function(){ window.location.href = 'hutterite-case-study.html'; }, 560);
+        navigateWithVeil('hutterite-case-study.html');
       } else {
         window.location.href = 'hutterite-case-study.html';
       }
