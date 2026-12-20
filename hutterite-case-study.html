@@ -88,6 +88,24 @@ html{scroll-behavior:smooth;scroll-padding-top:110px}body{background:var(--fc-pa
 /* Temporarily hide the floating service navigation on this case-study page. */
 .float-nav[hidden]{display:none!important}
 #outcome{border-bottom:0;padding-bottom:0}
+
+/* A compact, editorial gallery of authentic collaboration evidence. */
+.fc-collaboration{margin-top:42px}
+.fc-collaboration h3{font:700 clamp(1.7rem,3.1vw,2.55rem)/1.13 var(--fc-sans);letter-spacing:-.055em;color:var(--fc-ink);max-width:600px;margin:0 0 12px}
+.fc-collaboration h3 em{font:italic 600 1em var(--fc-serif);color:var(--fc-red)}
+.fc-collaboration>p{font-size:.95rem;line-height:1.75;margin-bottom:20px}
+.fc-collaboration-grid{grid-template-columns:repeat(3,minmax(0,1fr));gap:14px;margin-top:23px}
+.fc-collaboration-grid .fc-evidence-card{border-radius:10px;border-color:#d7ddcf;box-shadow:0 7px 18px rgba(41,52,42,.06)}
+.fc-collaboration-grid .fc-client-visual{height:390px;padding:18px 12px;background:radial-gradient(ellipse at 45% 28%,#52644a 0%,#303e30 55%,#202c23 100%);overflow:hidden}
+.fc-collaboration-grid .fc-client-visual img{width:auto;max-width:100%;height:auto;max-height:100%;object-fit:contain;border-radius:10px;border:3px solid #1e2621;box-shadow:0 10px 24px #10181050;transition:transform .25s ease}
+.fc-collaboration-grid .fc-client-visual:hover img{transform:scale(1.025)}
+.fc-collaboration-grid figcaption{padding:17px;gap:8px}
+.fc-collaboration-grid figcaption strong{font-size:1rem;letter-spacing:-.025em;line-height:1.35}
+.fc-collaboration-grid figcaption span{font-size:.82rem;line-height:1.65}
+.fc-collaboration-grid figcaption a{font-size:.78rem;padding-top:8px}
+@media(min-width:601px) and (max-width:760px){.fc-collaboration-grid{grid-template-columns:repeat(2,minmax(0,1fr))}.fc-collaboration-grid .fc-client-visual{height:350px}}
+@media(max-width:600px){.fc-collaboration{margin-top:32px}.fc-collaboration-grid{grid-template-columns:minmax(0,1fr);gap:13px}.fc-collaboration-grid .fc-client-visual{height:360px;padding:14px}.fc-collaboration-grid figcaption{padding:16px}}
+@media(prefers-reduced-motion:reduce){.fc-collaboration-grid .fc-client-visual img{transition:none}.fc-collaboration-grid .fc-client-visual:hover img{transform:none}}
 </style>
 </head>
 <body>
@@ -118,16 +136,23 @@ html{scroll-behavior:smooth;scroll-padding-top:110px}body{background:var(--fc-pa
 <div class="fc-note fc-market-question"><div class="fc-note-mark" aria-hidden="true">?</div><p><strong>Core design question</strong><br>How might we make a complex multi-vendor marketplace feel simple, trustworthy and local for buyers — while giving vendors a dashboard they can use confidently?</p></div>
 </section>
 <section class="fc-section" id="process"><div class="fc-eyebrow">02 / Focused process</div><h2>Six weeks to bring <em>both sides together.</em></h2><p class="fc-intro">My role covered UX research, information architecture, user flows, UI design, prototyping and a shared design system. Rather than treating the storefront and dashboard separately, I designed them as connected journeys.</p><div class="fc-process"><article class="fc-phase"><span>DISCOVER</span><h3>Understand the model</h3><p>Research buyers, sellers, location-based delivery and catalogue requirements.</p></article><article class="fc-phase"><span>STRUCTURE</span><h3>Map the journeys</h3><p>Organise storefront navigation and vendor tasks around buyer and seller needs.</p></article><article class="fc-phase"><span>DESIGN</span><h3>Prototype and refine</h3><p>Build responsive interfaces for both sides and refine the flows from feedback.</p></article></div><div class="fc-responsibilities"><span>UX research</span><span>User flows</span><span>Responsive UI</span><span>Design system</span><span>Prototyping</span><span>Vendor dashboard</span></div></section>
-<section class="fc-section" id="challenge"><div class="fc-eyebrow">03 / What didn’t go to plan</div><h2>Midway through, the brief <em>changed.</em></h2><p class="fc-intro">The initial scope focused on products. Midway through the project, the client explained that the colonies also provide services, and asked us to include them in the marketplace.</p><p>The existing product-first user flow was no longer sufficient. Services have a different purchase intent: buyers may need to enquire, request a quote or discuss the work instead of simply adding an item to a cart. It also introduced a new set of needs for vendors.</p><div class="fc-problem-grid"><article class="fc-problem"><span class="n">ORIGINAL ASSUMPTION</span><h3>Products only</h3><p>We had planned around browsing and ordering physical goods.</p></article><article class="fc-problem"><span class="n">NEW REQUIREMENT</span><h3>Services too</h3><p>The client needed the same platform to support community service providers.</p></article><article class="fc-problem"><span class="n">OUR RESPONSE</span><h3>Research and adapt</h3><p>We researched the additional journey, revised the user flow and integrated services into the experience.</p></article></div><div class="fc-note"><div class="fc-note-mark">✳</div><p><strong>What I learned</strong><br>A clear initial scope is important, but a marketplace needs to accommodate real business behaviour. I learned to revisit assumptions when a new requirement changes the user journey, rather than forcing it into an existing flow.</p></div><h3>Client review &amp; feedback</h3><p>Feedback and review exchanges helped align design decisions with the client team and prepare the work for development.</p>
-<div class="fc-evidence-grid fc-client-evidence">
-<figure class="fc-evidence-card">
-<a class="fc-client-visual" href="hutterite-design-review.webp" target="_blank" rel="noopener" aria-label="View design review and approval workflow screenshot"><img src="hutterite-design-review.webp" width="574" height="678" alt="Project task activity shows design work moving between To Do and Things to Approve, with comments about terms and conditions." loading="lazy"></a>
-<figcaption><strong>Design review &amp; approval workflow</strong><span>Client discussions and task status updates as the design progressed towards development.</span><a href="hutterite-design-review.webp" target="_blank" rel="noopener">View full size ↗</a></figcaption>
-</figure>
-<figure class="fc-evidence-card">
-<a class="fc-client-visual" href="hutterite-client-feedback.webp" target="_blank" rel="noopener" aria-label="View positive client feedback screenshot"><img src="hutterite-client-feedback.webp" width="718" height="1118" alt="Client team member responds positively to the shared buyer-side Figma design: looks good to me." loading="lazy"></a>
-<figcaption><strong>Positive feedback from the client team</strong><span>A team member responded “looks good to me” after reviewing the shared buyer-side design.</span><a href="hutterite-client-feedback.webp" target="_blank" rel="noopener">View full size ↗</a></figcaption>
-</figure>
+<section class="fc-section" id="challenge"><div class="fc-eyebrow">03 / What didn’t go to plan</div><h2>Midway through, the brief <em>changed.</em></h2><p class="fc-intro">The initial scope focused on products. Midway through the project, the client explained that the colonies also provide services, and asked us to include them in the marketplace.</p><p>The existing product-first user flow was no longer sufficient. Services have a different purchase intent: buyers may need to enquire, request a quote or discuss the work instead of simply adding an item to a cart. It also introduced a new set of needs for vendors.</p><div class="fc-problem-grid"><article class="fc-problem"><span class="n">ORIGINAL ASSUMPTION</span><h3>Products only</h3><p>We had planned around browsing and ordering physical goods.</p></article><article class="fc-problem"><span class="n">NEW REQUIREMENT</span><h3>Services too</h3><p>The client needed the same platform to support community service providers.</p></article><article class="fc-problem"><span class="n">OUR RESPONSE</span><h3>Research and adapt</h3><p>We researched the additional journey, revised the user flow and integrated services into the experience.</p></article></div><div class="fc-note"><div class="fc-note-mark">✳</div><p><strong>What I learned</strong><br>A clear initial scope is important, but a marketplace needs to accommodate real business behaviour. I learned to revisit assumptions when a new requirement changes the user journey, rather than forcing it into an existing flow.</p></div><div class="fc-collaboration" aria-labelledby="fc-collaboration-heading">
+  <h3 id="fc-collaboration-heading">How I work with the <em>team and client.</em></h3>
+  <p>Throughout the project, I stayed in touch with the team, coordinated design discussions and shared work for feedback. These conversations show how I kept the work moving and everyone aligned.</p>
+  <div class="fc-evidence-grid fc-client-evidence fc-collaboration-grid">
+    <figure class="fc-evidence-card">
+      <a class="fc-client-visual" href="hutterite-team-updates.webp" target="_blank" rel="noopener" aria-label="View project updates and design coordination at full size"><img src="hutterite-team-updates.webp" width="718" height="1438" alt="Team chat discussing design updates, changes and category imagery requirements." loading="lazy"></a>
+      <figcaption><strong>Keeping the team aligned</strong><span>Checking progress, clarifying design changes and coordinating the visuals needed for marketplace categories.</span><a href="hutterite-team-updates.webp" target="_blank" rel="noopener">View conversation ↗</a></figcaption>
+    </figure>
+    <figure class="fc-evidence-card">
+      <a class="fc-client-visual" href="hutterite-team-meetings.webp" target="_blank" rel="noopener" aria-label="View meeting coordination at full size"><img src="hutterite-team-meetings.webp" width="718" height="1430" alt="Team conversation coordinating availability and sharing a Google Meet link for discussion." loading="lazy"></a>
+      <figcaption><strong>Making time to talk things through</strong><span>Coordinating live discussions with the team to review work and keep the next steps clear.</span><a href="hutterite-team-meetings.webp" target="_blank" rel="noopener">View conversation ↗</a></figcaption>
+    </figure>
+    <figure class="fc-evidence-card">
+      <a class="fc-client-visual" href="hutterite-client-feedback.webp" target="_blank" rel="noopener" aria-label="View positive client feedback at full size"><img src="hutterite-client-feedback.webp" width="718" height="1118" alt="Client team member responds positively to the shared buyer-side Figma design: looks good to me." loading="lazy"></a>
+      <figcaption><strong>Sharing work and inviting feedback</strong><span>After reviewing the shared buyer-side design, a client team member responded “looks good to me.”</span><a href="hutterite-client-feedback.webp" target="_blank" rel="noopener">View conversation ↗</a></figcaption>
+    </figure>
+  </div>
 </div>
 </section>
 <section class="fc-section" id="experience"><div class="fc-eyebrow">04 / Design decisions</div><h2>Two buying journeys. <em>One marketplace.</em></h2><p class="fc-intro">The final design supports traditional product discovery and ordering alongside service enquiries and quote requests. The vendor dashboard helps sellers manage listings, orders and enquiries on the same platform.</p>
